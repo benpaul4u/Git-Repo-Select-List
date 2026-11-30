@@ -26,4 +26,3 @@ never repeated.
 
 | Repo | Stars | License | Description | Last push | Run date |
 |------|-------|---------|-------------|-----------|----------|
-| [orbitdb/orbitdb](https://github.com/orbitdb/orbitdb) | 8,826 | MIT | Peer-to-Peer Databases for the Decentralized Web | 2026-11-30 | 2026-11-30 |
