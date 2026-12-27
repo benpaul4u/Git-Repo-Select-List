@@ -26,3 +26,9 @@ never repeated.
 
 | Repo | Stars | License | Description | Last push | Run date |
 |------|-------|---------|-------------|-----------|----------|
+
+## Spreadsheet / Document engines
+
+| Repo | Stars | License | Description | Last push | Run date |
+|------|-------|---------|-------------|-----------|----------|
+| [kartikwibowo/mackichan-scientific-workplace](https://github.com/kartikwibowo/mackichan-scientific-workplace) | 591 | unknown | Mackichan Software's Scientific Workplace bundles the company's technical document editor into one tool, with LaTeX-based typesetting and a computer algebra engine, packaged for Windows users. | 2026-12-13 | 2026-12-27 |
