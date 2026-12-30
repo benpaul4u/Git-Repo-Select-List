@@ -26,6 +26,7 @@ never repeated.
 
 | Repo | Stars | License | Description | Last push | Run date |
 |------|-------|---------|-------------|-----------|----------|
+| [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | 4,892 | AGPL-3.0 | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub). | 2026-12-20 | 2026-12-30 |
 
 ## Spreadsheet / Document engines
 
