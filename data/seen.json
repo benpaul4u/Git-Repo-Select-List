@@ -1,5 +1,6 @@
 [
   "amark/gun",
+  "amcharts/amcharts4",
   "antvis/ava",
   "antvis/g2plot",
   "appwrite/appwrite",
