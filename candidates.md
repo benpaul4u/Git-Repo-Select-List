@@ -16,7 +16,6 @@ never repeated.
 
 | Repo | Stars | License | Description | Last push | Run date |
 |------|-------|---------|-------------|-----------|----------|
-| [amcharts/amcharts4](https://github.com/amcharts/amcharts4) | 1,176 | unknown | The most advanced amCharts charting library for JavaScript and TypeScript apps. | 2027-01-01 | 2027-01-01 |
 
 ## File I/O (office formats)
 
